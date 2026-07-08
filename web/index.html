@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sate Maranggi — Cita Rasa Asli Nusantara</title>
+    <meta name="description" content="Sate Maranggi khas Purwakarta dengan bumbu rempah pilihan yang menggugah selera.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="landing.css">
+</head>
+
+<body>
+
+    <!-- ======================== LANDING PAGE VIEW ======================== -->
+    <div id="landing-view" class="view active"
+        style="display:block;position:relative;overflow-y:auto;overflow-x:hidden;min-height:100vh">
+
+        <!-- Navbar -->
+        <nav class="land-nav" id="main-nav">
+            <a href="#" class="land-brand">
+                <div class="land-logo-box">🔥</div>
+                <span>Sate Maranggi</span>
+            </a>
+            <ul class="land-nav-links">
+                <li><a href="#land-home">Beranda</a></li>
+                <li><a href="#land-produk">Menu</a></li>
+                <li><a href="#land-keunggulan">Keunggulan</a></li>
+                <li><a href="#land-kontak">Kontak</a></li>
+            </ul>
+            <button class="land-btn-login" onclick="goToLogin()">🔐 Login Staff</button>
+        </nav>
+
+        <!-- HERO -->
+        <section class="land-hero" id="land-home">
+            <div class="land-hero-bg-dots"></div>
+            <div class="land-orb land-orb-1"></div>
+            <div class="land-orb land-orb-2"></div>
+
+            <div class="land-hero-content">
+                <div class="land-badge">🏆 Restoran Terbaik Purwakarta 2024</div>
+                <h1 class="land-hero-title">
+                    <span>Cita Rasa</span>
+                    <span class="land-gradient-text">Sate Maranggi</span>
+                </h1>
+                <p class="land-hero-desc">
+                    Kelezatan sate khas Purwakarta dengan bumbu rempah pilihan warisan leluhur.
+                    Dibakar dengan arang pilihan, fresh setiap hari sejak 1985.
+                </p>
+                <div class="land-hero-actions">
+                    <a href="#land-produk" class="land-btn-cta-primary">🍢 Lihat Menu Kami</a>
+                    <a href="#land-kontak" class="land-btn-cta-secondary">📞 Hubungi Kami</a>
+                </div>
+                <div class="land-hero-stats">
+                    <div class="land-stat"><span class="land-stat-num">10K+</span><span class="land-stat-lbl">Pelanggan
+                            Puas</span></div>
+                    <div class="land-stat-div"></div>
+                    <div class="land-stat"><span class="land-stat-num">6</span><span class="land-stat-lbl">Menu
+                            Pilihan</span></div>
+                    <div class="land-stat-div"></div>
+                    <div class="land-stat"><span class="land-stat-num">2th</span><span
+                            class="land-stat-lbl">Berpengalaman</span></div>
+                </div>
+            </div>
+
+            <div class="land-hero-visual">
+                <div class="land-img-blob">
+                    <img src="hero.png" alt="Sate Maranggi Lezat">
+                </div>
+                <div class="land-floating-card land-fc-1">
+                    <span class="land-fc-icon">⭐</span>
+                    <div><strong>Rating 4.9/5</strong><small>1.200+ ulasan</small></div>
+                </div>
+                <div class="land-floating-card land-fc-2">
+                    <span class="land-fc-icon">🔥</span>
+                    <div><strong>Menu Terlaris</strong><small>Sate Original</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUK KAMI -->
+        <section class="land-section land-section-light" id="land-produk">
+            <div class="land-section-header">
+                <span class="land-section-tag">✦ Menu Kami</span>
+                <h2>Pilihan <span class="land-gradient-text">Menu Terbaik</span></h2>
+                <p>Dari sate sapi premium hingga minuman segar, setiap hidangan dibuat dengan bahan pilihan berkualitas
+                    tinggi.</p>
+            </div>
+
+            <div class="land-filter-bar">
+                <button class="land-filter active" onclick="filterMenu('semua',this)">Semua</button>
+                <button class="land-filter" onclick="filterMenu('sate',this)">🍢 Sate</button>
+                <button class="land-filter" onclick="filterMenu('makanan',this)">🍚 Makanan</button>
+                <button class="land-filter" onclick="filterMenu('minuman',this)">🥤 Minuman</button>
+            </div>
+
+            <div class="land-menu-grid" id="land-menu-grid">
+                <div class="land-menu-card reveal" data-cat="sate">
+                    <div class="land-menu-img"><img src="Sate Meranggi.jpg" alt="Sate Maranggi Original" style="width: 100%; height: 100%; object-fit: contain;"></div>
+                    <div class="land-menu-body">
+                        <span class="land-menu-tag">Sate</span>
+                        <h3>Sate Maranggi Original</h3>
+                        <p>Daging sapi pilihan dengan bumbu maranggi khas. Gurih, harum, dan menggugah selera.</p>
+                        <div class="land-menu-footer">
+                            <span class="land-menu-price">Rp 30.000</span>
+                            <span class="land-popular-badge">⭐ Terlaris</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="land-menu-card reveal" data-cat="sate">
+                    <div class="land-menu-img"><img src="Sate_Maranggi_Sapi.jpeg" alt="Sate Maranggi Jumbo" style="width: 100%; height: 100%; object-fit: contain;"></div>
+                    <div class="land-menu-body">
+                        <span class="land-menu-tag">Sate</span>
+                        <h3>Sate Maranggi Jumbo</h3>
+                        <p>Versi jumbo untuk porsi lebih besar. Cocok bagi yang ingin makan kenyang dan puas!</p>
+                        <div class="land-menu-footer">
+                            <span class="land-menu-price">Rp 40.000</span>
+                            <span class="land-popular-badge">🔥 Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="land-menu-card reveal" data-cat="makanan">
+                    <div class="land-menu-img"><img src="Nasi_Putih.png" alt="Nasi Putih" style="width: 100%; height: 100%; object-fit: contain;"></div>
+                    <div class="land-menu-body">
+                        <span class="land-menu-tag">Makanan</span>
+                        <h3>Nasi Putih</h3>
+                        <p>Nasi putih pulen yang dimasak fresh setiap hari sebagai teman sate favorit Anda.</p>
+                        <div class="land-menu-footer">
+                            <span class="land-menu-price">Rp 5.000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="land-menu-card reveal" data-cat="makanan">
+                    <div class="land-menu-img"><img src="Lontong.jpg" alt="Lontong" style="width: 100%; height: 100%; object-fit: contain;"></div>
+                    <div class="land-menu-body">
+                        <span class="land-menu-tag">Makanan</span>
+                        <h3>Lontong</h3>
+                        <p>Lontong padat gurih yang pas disantap bersama sate maranggi hangat berkuah.</p>
+                        <div class="land-menu-footer">
+                            <span class="land-menu-price">Rp 5.000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="land-menu-card reveal" data-cat="minuman">
+                    <div class="land-menu-img"><img src="Es_Teh_Manis.jpg" alt="Es Teh Manis" style="width: 100%; height: 100%; object-fit: contain;"></div>
+                    <div class="land-menu-body">
+                        <span class="land-menu-tag">Minuman</span>
+                        <h3>Es Teh Manis</h3>
+                        <p>Teh manis dingin yang menyegarkan, teman sempurna setelah menikmati sate panas.</p>
+                        <div class="land-menu-footer">
+                            <span class="land-menu-price">Rp 5.000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="land-menu-card reveal" data-cat="minuman">
+                    <div class="land-menu-img"><img src="Air_Mineral.jpeg" alt="Air Mineral" style="width: 100%; height: 100%; object-fit: contain;"></div>
+                    <div class="land-menu-body">
+                        <span class="land-menu-tag">Minuman</span>
+                        <h3>Air Mineral</h3>
+                        <p>Air mineral segar untuk menjaga tubuh tetap terhidrasi saat menikmati sajian kami.</p>
+                        <div class="land-menu-footer">
+                            <span class="land-menu-price">Rp 4.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KEUNGGULAN -->
+        <section class="land-section land-section-warm" id="land-keunggulan">
+            <div class="land-section-header">
+                <span class="land-section-tag">✦ Mengapa Kami</span>
+                <h2>Keunggulan <span class="land-gradient-text">Kami</span></h2>
+                <p>Berkomitmen memberikan pengalaman kuliner terbaik dengan standar kualitas tertinggi.</p>
+            </div>
+            <div class="land-keunggulan-grid">
+                <div class="land-keunggulan-card reveal">
+                    <div class="land-k-icon">🥩</div>
+                    <h3>Bahan Segar Pilihan</h3>
+                    <p>Kami hanya menggunakan daging sapi berkualitas dari peternak terpercaya, dipilih fresh setiap
+                        pagi.</p>
+                </div>
+                <div class="land-keunggulan-card reveal">
+                    <div class="land-k-icon">🔥</div>
+                    <h3>Dibakar dengan Arang</h3>
+                    <p>Sate kami dibakar menggunakan arang kayu pilihan yang menghasilkan cita rasa khas dan aroma
+                        memanjakan.</p>
+                </div>
+                <div class="land-keunggulan-card reveal">
+                    <div class="land-k-icon">🌿</div>
+                    <h3>Bumbu Rahasia Leluhur</h3>
+                    <p>Perpaduan rempah alami warisan leluhur yang telah melewati pengujian selama puluhan tahun.</p>
+                </div>
+                <div class="land-keunggulan-card reveal">
+                    <div class="land-k-icon">⚡</div>
+                    <h3>Pelayanan Cepat</h3>
+                    <p>Tim kami yang terlatih memastikan setiap pelanggan terlayani dengan cepat, tepat, dan
+                        menyenangkan.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- KONTAK -->
+        <section class="land-section land-section-light" id="land-kontak">
+            <div class="land-section-header">
+                <span class="land-section-tag">✦ Hubungi Kami</span>
+                <h2>Kami Siap <span class="land-gradient-text">Melayani</span></h2>
+                <p>Ada pertanyaan, pesanan khusus? Kami selalu siap membantu Anda!</p>
+            </div>
+            <div class="land-kontak-layout">
+                <div class="land-kontak-info">
+                    <div class="land-kontak-item reveal">
+                        <div class="land-kontak-icon">📍</div>
+                        <div>
+                            <strong>Alamat</strong>
+                            <p>Jl. Basuki Rahmat GG. Mayor Kosim Purwakarta, Jawa Barat 41116</p>
+                        </div>
+                    </div>
+                    <div class="land-kontak-item reveal">
+                        <div class="land-kontak-icon">📞</div>
+                        <div>
+                            <strong>Telepon / WhatsApp</strong>
+                            <p>+62 812-3456-7890<br>Buka 09.00 – 22.00 WIB</p>
+                        </div>
+                    </div>
+                    <div class="land-kontak-item reveal">
+                        <div class="land-kontak-icon">📧</div>
+                        <div>
+                            <strong>Email</strong>
+                            <p>info@satemaranggi.id</p>
+                        </div>
+                    </div>
+                    <div class="land-kontak-item reveal">
+                        <div class="land-kontak-icon">🕐</div>
+                        <div>
+                            <strong>Jam Buka</strong>
+                            <p>Senin – Minggu: 09.00 – 22.00 WIB<br>Termasuk Hari Libur</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="land-form-card reveal">
+                    <h3>Kirim Pesan</h3>
+                    <p>Isi formulir ini dan kami akan segera menghubungi Anda.</p>
+                    <form onsubmit="submitKontak(event)">
+                        <div class="land-form-row">
+                            <div class="land-form-group">
+                                <label>Nama Lengkap</label>
+                                <input type="text" id="kontak-nama" placeholder="Nama Anda" required>
+                            </div>
+                            <div class="land-form-group">
+                                <label>WhatsApp</label>
+                                <input type="tel" placeholder="08xxxxxxxxxx">
+                            </div>
+                        </div>
+                        <div class="land-form-group">
+                            <label>Pesan / Pertanyaan</label>
+                            <textarea placeholder="Tulis pesan Anda di sini..."></textarea>
+                        </div>
+                        <button type="submit" class="land-btn-send">📨 Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="land-footer">
+            <div class="land-footer-inner">
+                <div class="land-footer-brand">
+                    <div class="land-logo-box">🔥</div>
+                    <div>
+                        <strong>Sate Maranggi</strong>
+                        <p>Cita rasa autentik sejak 1985</p>
+                    </div>
+                </div>
+                <p class="land-footer-copy">© 2026 Sate Maranggi. Semua hak cipta dilindungi.</p>
+                <button class="land-btn-login" onclick="goToLogin()" style="padding:10px 20px">🔐 Login Staff</button>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ======================== LOGIN VIEW ======================== -->
+    <div id="login-view" class="view hidden">
+        <div class="login-split">
+            <div class="login-left">
+                <div class="brand-badge">🔐 Staff Area</div>
+                <div class="login-hero">
+                    <div class="fire-icon">🔥</div>
+                    <h1>Sate Maranggi</h1>
+                    <p>Sistem manajemen restoran terintegrasi untuk admin, kasir, dan pemilik.</p>
+                </div>
+                <div class="login-features">
+                    <div class="feature-item"><span>✦</span> Manajemen Menu Real-time</div>
+                    <div class="feature-item"><span>✦</span> Laporan Keuangan Otomatis</div>
+                    <div class="feature-item"><span>✦</span> Point of Sale Kasir</div>
+                </div>
+                <button onclick="goToLanding()" style="
+                    margin-top:2rem; background:none; border:1px solid rgba(255,107,53,0.3);
+                    color:#FF6B35; padding:10px 20px; border-radius:8px; cursor:pointer;
+                    font-size:0.85rem; font-weight:600; transition:all 0.2s; width:fit-content;
+                " onmouseover="this.style.background='rgba(255,107,53,0.1)'" onmouseout="this.style.background='none'">
+                    ← Kembali ke Beranda
+                </button>
+            </div>
+            <div class="login-right">
+                <div class="login-form-card">
+                    <h2>Masuk ke Sistem</h2>
+                    <p class="login-subtitle">Silakan masukkan kredensial akun staff Anda.</p>
+                    <form id="login-form">
+                        <div class="field-group">
+                            <label for="username">Username</label>
+                            <div class="input-wrap">
+                                <span class="input-icon">👤</span>
+                                <input type="text" id="username" placeholder="Masukkan username" autocomplete="off"
+                                    required>
+                            </div>
+                        </div>
+                        <div class="field-group">
+                            <label for="password">Password</label>
+                            <div class="input-wrap">
+                                <span class="input-icon">🔒</span>
+                                <input type="password" id="password" placeholder="Masukkan password" required>
+                            </div>
+                        </div>
+                        <p id="login-error" class="error-msg"></p>
+                        <button type="submit" class="btn-login">
+                            <span>Masuk Sekarang</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+                    </form>
+                    <div class="hint-box">
+                        <p>💡 Demo: <strong>admin</strong> / <strong>kasir</strong> / <strong>pemilik</strong> ·
+                            Password: <strong>123</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================== ADMIN VIEW ======================== -->
+    <div id="admin-view" class="view hidden app-layout">
+        <aside class="sidebar" id="sidebar-admin">
+            <div class="sidebar-brand">
+                <div class="brand-logo">🔥</div>
+                <div>
+                    <p class="brand-title">Sate Maranggi</p>
+                    <p class="brand-role">Administrator</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <p class="nav-label">Menu Utama</p>
+                <button class="nav-item active" onclick="switchAdminTab('tab-admin-menu', this)">
+                    <span class="nav-icon">🍢</span> Kelola Menu
+                </button>
+                <button class="nav-item" onclick="switchAdminTab('tab-admin-bahan', this)">
+                    <span class="nav-icon">🥩</span> Bahan Baku
+                </button>
+                <button class="nav-item" onclick="switchAdminTab('tab-admin-user', this)">
+                    <span class="nav-icon">👥</span> Pengguna
+                </button>
+            </nav>
+            <button class="sidebar-logout" onclick="logout()"><span>⬅</span> Keluar</button>
+        </aside>
+        <main class="app-main">
+            <header class="app-header">
+                <div>
+                    <h2 id="admin-header-title">Kelola Menu Makanan</h2>
+                    <p class="header-sub" id="admin-header-sub">Tambah, ubah, dan hapus menu restoran</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-primary" id="btn-admin-action" onclick="tambahMenuAPI()">+ Tambah Menu</button>
+                </div>
+            </header>
+            <div id="tab-admin-menu" class="tab-content active">
+                <div class="data-card">
+                    <table class="data-table" id="admin-menu-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Nama Menu</th>
+                                <th>Harga</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+            <div id="tab-admin-bahan" class="tab-content hidden">
+                <div class="data-card">
+                    <table class="data-table" id="admin-bahan-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Nama Bahan</th>
+                                <th>Stok</th>
+                                <th>Harga/unit</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+            <div id="tab-admin-user" class="tab-content hidden">
+                <div class="data-card">
+                    <table class="data-table" id="admin-user-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Username</th>
+                                <th>Role</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- ======================== KASIR VIEW ======================== -->
+    <div id="kasir-view" class="view hidden app-layout">
+        <aside class="sidebar" id="sidebar-kasir">
+            <div class="sidebar-brand">
+                <div class="brand-logo">🔥</div>
+                <div>
+                    <p class="brand-title">Sate Maranggi</p>
+                    <p class="brand-role">Kasir POS</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <p class="nav-label">Transaksi</p>
+                <button class="nav-item active" onclick="switchKasirTab('tab-kasir-pos', this)">
+                    <span class="nav-icon">🛒</span> Point of Sale
+                </button>
+                <button class="nav-item" onclick="switchKasirTab('tab-kasir-riwayat', this)">
+                    <span class="nav-icon">📋</span> Riwayat
+                </button>
+            </nav>
+            <button class="sidebar-logout" onclick="logout()"><span>⬅</span> Keluar</button>
+        </aside>
+        <main class="app-main no-padding">
+            <div id="tab-kasir-pos" class="tab-content active pos-layout">
+                <div class="pos-menu-panel">
+                    <div class="pos-panel-header">
+                        <h2>Pilih Menu</h2>
+                        <span class="item-count" id="menu-count">0 item</span>
+                    </div>
+                    <div id="pos-menu-grid" class="pos-menu-grid"></div>
+                </div>
+                <div class="pos-cart-panel">
+                    <div class="pos-panel-header">
+                        <h2>Keranjang</h2>
+                        <button class="btn-clear" onclick="kosongkanKeranjang()">Kosongkan</button>
+                    </div>
+                    <div class="customer-field">
+                        <input type="text" id="nama-pembeli" placeholder="Nama pelanggan...">
+                    </div>
+                    <div id="cart-items" class="cart-list"></div>
+                    <div class="cart-empty-state" id="cart-empty">
+                        <p>🛒</p>
+                        <p>Keranjang kosong</p><small>Pilih menu di sebelah kiri</small>
+                    </div>
+                    <div class="cart-totals">
+                        <div class="total-row"><span>Subtotal</span><span id="pos-subtotal">Rp 0</span></div>
+                        <div class="total-row discount"><span>Diskon 5%</span><span id="pos-diskon">-</span></div>
+                        <div class="total-row tax"><span>PPN 10%</span><span id="pos-pajak">Rp 0</span></div>
+                        <div class="total-divider"></div>
+                        <div class="total-row grand"><span>Total</span><span id="pos-total">Rp 0</span></div>
+                        <button class="btn-pay" onclick="prosesPembayaranAPI()">💳 Bayar Sekarang</button>
+                    </div>
+                </div>
+            </div>
+            <div id="tab-kasir-riwayat" class="tab-content hidden">
+                <header class="app-header">
+                    <div>
+                        <h2>Riwayat Transaksi</h2>
+                        <p class="header-sub">Daftar semua transaksi selesai</p>
+                    </div>
+                    <button class="btn-primary" onclick="renderRiwayat()">🔄 Refresh</button>
+                </header>
+                <div class="data-card" style="margin:0 2rem">
+                    <table class="data-table" id="riwayat-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Tanggal</th>
+                                <th>Pelanggan</th>
+                                <th>Total Bayar</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- ======================== PEMILIK VIEW ======================== -->
+    <div id="pemilik-view" class="view hidden app-layout">
+        <aside class="sidebar" id="sidebar-pemilik">
+            <div class="sidebar-brand">
+                <div class="brand-logo">🔥</div>
+                <div>
+                    <p class="brand-title">Sate Maranggi</p>
+                    <p class="brand-role">Dashboard Pemilik</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <p class="nav-label">Laporan</p>
+                <button class="nav-item active"><span class="nav-icon">📊</span> Ringkasan Keuangan</button>
+            </nav>
+            <button class="sidebar-logout" onclick="logout()"><span>⬅</span> Keluar</button>
+        </aside>
+        <main class="app-main">
+            <header class="app-header">
+                <div>
+                    <h2>Laporan Keuangan</h2>
+                    <p class="header-sub">Ringkasan finansial restoran secara keseluruhan</p>
+                </div>
+                <div style="display:flex; gap:10px; align-items:center;">
+                    <select id="filter-waktu" onchange="fetchStats()"
+                        style="padding:10px 15px; border-radius:10px; border:1px solid var(--border); font-family:inherit;">
+                        <option value="semua">Semua Waktu</option>
+                        <option value="harian">Hari Ini</option>
+                        <option value="bulanan">Bulan Ini</option>
+                    </select>
+                    <button class="btn-primary" onclick="fetchStats()">🔄 Refresh</button>
+                </div>
+            </header>
+            <div class="stats-row">
+                <div class="stat-card stat-green">
+                    <div class="stat-icon">💰</div>
+                    <p class="stat-label">Total Pemasukan</p>
+                    <p class="stat-value" id="stat-masuk">Rp 0</p>
+                    <p class="stat-hint">Dari seluruh transaksi</p>
+                </div>
+                <div class="stat-card stat-red">
+                    <div class="stat-icon">🛍️</div>
+                    <p class="stat-label">Total Pengeluaran</p>
+                    <p class="stat-value" id="stat-keluar">Rp 0</p>
+                    <p class="stat-hint">Pembelian bahan baku</p>
+                </div>
+                <div class="stat-card stat-orange">
+                    <div class="stat-icon">📈</div>
+                    <p class="stat-label">Keuntungan Bersih</p>
+                    <p class="stat-value" id="stat-untung">Rp 0</p>
+                    <p class="stat-hint">Pemasukan − Pengeluaran</p>
+                </div>
+            </div>
+            <div class="data-card" style="margin-top:2rem">
+                <div class="card-heading">
+                    <h3>Grafik Pemasukan Transaksi</h3>
+                </div>
+                <canvas id="laporanChart" style="max-height: 300px; width: 100%;"></canvas>
+            </div>
+            <div class="data-card" style="margin-top:2rem">
+                <div class="card-heading">
+                    <h3>Transaksi Terakhir</h3>
+                </div>
+                <table class="data-table" id="pemilik-trx-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Tanggal</th>
+                            <th>Pelanggan</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <!-- Tambahan: Laporan Stok Bahan Baku untuk Pemilik -->
+            <div class="data-card" style="margin-top:2rem">
+                <div class="card-heading">
+                    <h3>Data Stok Bahan Baku</h3>
+                </div>
+                <table class="data-table" id="pemilik-bahan-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Nama Bahan</th>
+                            <th>Stok Tersedia</th>
+                            <th>Total Nilai (Rp)</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast hidden">
+        <span class="toast-icon">🔥</span>
+        <span id="toast-msg">Notifikasi</span>
+    </div>
+
+    <!-- Ambient BG (hanya untuk view POS/Admin) -->
+    <div class="ambient-bg" id="ambient-bg" style="display:none">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <!-- User Modal -->
+    <div id="user-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h3 id="user-modal-title">Tambah Pengguna Baru</h3>
+            <form id="user-form" onsubmit="simpanUser(event)">
+                <input type="hidden" id="user-id">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="user-username" placeholder="Masukkan username" required autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="user-password" placeholder="Masukkan password" required
+                        autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <label>Role</label>
+                    <select id="user-role" required
+                        style="width: 100%; padding: 11px 14px; background: #FFF8F3; border: 1.5px solid rgba(0,0,0,0.08); border-radius: 10px; font-family: 'Inter', sans-serif;">
+                        <option value="Admin">Admin</option>
+                        <option value="Kasir">Kasir</option>
+                        <option value="Pemilik">Pemilik</option>
+                    </select>
+                </div>
+                <div class="modal-actions" style="display:flex; gap:10px; margin-top:2rem;">
+                    <button type="button" class="btn-secondary" style="flex:1" onclick="tutupUserModal()">Batal</button>
+                    <button type="submit" class="btn-primary" style="flex:1">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Bahan Baku Modal -->
+    <div id="bahan-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h3 id="bahan-modal-title">Tambah Bahan Baku Baru</h3>
+            <form id="bahan-form" onsubmit="simpanBahan(event)">
+                <input type="hidden" id="bahan-id">
+                <div class="form-group">
+                    <label>Nama Bahan</label>
+                    <input type="text" id="bahan-nama" placeholder="Contoh: Daging Ayam" required autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <label>Stok (Unit)</label>
+                    <input type="number" id="bahan-stok" placeholder="Contoh: 50" required min="0" autocomplete="off">
+                </div>
+                <div class="form-group">
+                    <label>Harga per Unit (Rp)</label>
+                    <input type="number" id="bahan-harga" placeholder="Contoh: 15000" required min="0"
+                        autocomplete="off">
+                </div>
+                <div class="modal-actions" style="display:flex; gap:10px; margin-top:2rem;">
+                    <button type="button" class="btn-secondary" style="flex:1"
+                        onclick="tutupBahanModal()">Batal</button>
+                    <button type="submit" class="btn-primary" style="flex:1">Simpan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
+
+<!-- Struk Print Area -->
+<div id="struk-print-area" class="print-only">
+    <h2>SATE MARANGGI PBO</h2>
+    <p>Jl. Contoh No. 123, Jawa Barat<br>
+        Telp: 0812-3456-7890</p>
+    <hr style="border:1px dashed #000;">
+    <p>No Trx: <span id="struk-id"></span><br>
+        Tanggal: <span id="struk-tanggal"></span><br>
+        Pelanggan: <span id="struk-pelanggan"></span></p>
+    <hr style="border:1px dashed #000;">
+    <table>
+        <thead>
+            <tr>
+                <th>Item</th>
+                <th class="text-right">Qty</th>
+                <th class="text-right">Subtotal</th>
+            </tr>
+        </thead>
+        <tbody id="struk-items"></tbody>
+    </table>
+    <h3 class="text-right" style="margin-top:10px;">Total: <span id="struk-total"></span></h3>
+    <p style="text-align:center; margin-top:20px; font-size:0.9rem;">Terima Kasih Atas Kunjungan Anda!</p>
+</div>
